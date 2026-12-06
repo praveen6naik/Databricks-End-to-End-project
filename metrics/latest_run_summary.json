@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-05T15:18:24.615676+00:00",
-  "target_date": "2026-12-04",
+  "timestamp": "2026-12-06T15:21:34.004534+00:00",
+  "target_date": "2026-12-05",
   "environment": "prod",
-  "record_count": 523,
-  "file_size_bytes": 722308,
-  "file_size_formatted": "705.38 KB",
+  "record_count": 572,
+  "file_size_bytes": 771954,
+  "file_size_formatted": "753.86 KB",
   "volume_target": "bronze_prod/ecommerce/raw_landing/api_orders",
   "upload_status": "STAGED_LOCAL",
-  "file_name": "orders_2026-12-04.json",
-  "relative_path": "landing_data/api_orders/year=2026/month=12/day=04/orders_2026-12-04.json"
+  "file_name": "orders_2026-12-05.json",
+  "relative_path": "landing_data/api_orders/year=2026/month=12/day=05/orders_2026-12-05.json"
 }
