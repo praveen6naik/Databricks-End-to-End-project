@@ -427,5 +427,18 @@
     "upload_status": "STAGED_LOCAL",
     "trigger_type": "schedule",
     "file_name": "orders_2026-12-18.json"
+  },
+  {
+    "run_id": "50620754961",
+    "timestamp": "2026-12-20T11:44:48.718168+00:00",
+    "target_date": "2026-12-19",
+    "environment": "prod",
+    "record_count": 613,
+    "file_size_bytes": 830485,
+    "file_size_formatted": "811.02 KB",
+    "volume_target": "bronze_prod/ecommerce/raw_landing/api_orders",
+    "upload_status": "STAGED_LOCAL",
+    "trigger_type": "schedule",
+    "file_name": "orders_2026-12-19.json"
   }
 ]
